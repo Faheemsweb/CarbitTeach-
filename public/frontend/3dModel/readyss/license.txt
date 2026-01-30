@@ -1,0 +1,11 @@
+Model Information:
+* title:	Laptop 14'' - Game Ready / PBR / LODs
+* source:	https://sketchfab.com/3d-models/laptop-14-game-ready-pbr-lods-ea5d19672e7940a38c05342c677af68e
+* author:	Mateus Damázio (https://sketchfab.com/m4teusdamazio)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Laptop 14'' - Game Ready / PBR / LODs" (https://sketchfab.com/3d-models/laptop-14-game-ready-pbr-lods-ea5d19672e7940a38c05342c677af68e) by Mateus Damázio (https://sketchfab.com/m4teusdamazio) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
